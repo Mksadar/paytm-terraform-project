@@ -21,3 +21,6 @@ crash.log
 *.tfvars
 *.exe
 .terraform/
+.terraform/
+*.tfstate
+*.tfstate.backup
